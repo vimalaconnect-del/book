@@ -1,0 +1,26 @@
+.books-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  min-height: 80vh;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  color: #1a237e;
+}
+
+.error-msg {
+  text-align: center;
+  color: red;
+  font-size: 1rem;
+  margin-top: 50px;
+}
